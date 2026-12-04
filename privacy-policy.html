@@ -134,20 +134,28 @@
         </ul>
         <br /><h2 id="information-collection-and-use">Information Collection and Use</h2>
         <p>
-            The Application does not send analytics, usage statistics or crash reports to the Service Provider, and it
-            does not include any analytics or crash-reporting service. The Application does not collect your contacts,
+            The Application uses Google Analytics for Firebase to understand how the game is played, for example how
+            many players start a world, how long runs last, which power-ups are used and whether the shop is opened.
+            These gameplay events are sent together with an app instance identifier created by Firebase, the
+            identifier for vendor, your device model, iOS version, language and app version, and an approximate location
+            (country or region) that Google derives from your IP address. Analytics is not linked to your name, email or
+            Game Center account, does not use the advertising identifier (IDFA) and is not used for advertising. If you
+            are in the EEA, the UK or Switzerland, the choices you make in Google's consent form also apply to
+            analytics.
+        </p>
+        <p>
+            The Application does not include a crash-reporting service and does not collect your contacts, precise
             location, photos or anything you type.
         </p>
         <p>
-            For tuning and debugging, the Application keeps a short log of gameplay events on your device only, such as
-            which world you started and the result of a run. This log is never uploaded anywhere and is deleted when you
-            delete the Application.
+            For tuning and debugging, the Application also keeps a short copy of these gameplay events on your device.
+            That file is not uploaded and is deleted when you delete the Application.
         </p>
         <p>
             The only information that leaves your device because of the Application is the information handled by the
-            third-party services described in this policy: Google AdMob (advertising), Apple Game Center (leaderboards
-            and achievements) and Apple (in-app purchases and, if you have chosen to share it with developers, anonymous
-            crash and usage reports through Apple's own analytics).
+            third-party services described in this policy: Google Analytics for Firebase (analytics), Google AdMob
+            (advertising), Apple Game Center (leaderboards and achievements) and Apple (in-app purchases and, if you have
+            chosen to share it with developers, anonymous crash and usage reports through Apple's own analytics).
         </p>
         <br /><h2 id="notifications-and-the-home-screen-widget">Notifications and the home-screen widget</h2>
         <p>
@@ -175,8 +183,9 @@
         <p>
             Versions 1.x of Orbit Guard used Google Firebase: an anonymous sign-in and a worldwide leaderboard that
             stored the player name and avatar you chose together with your best times, along with analytics and crash
-            reporting. Version 2.0 does not use Firebase and no longer sends this information anywhere. Information
-            created by earlier versions and still held by Firebase can be deleted on request: write to
+            reporting. Version 2.0 no longer uses the Firebase sign-in, leaderboard or crash reporting and no longer sends
+            your player name, avatar or times to Firebase; since version 2.0.2 it uses Google Analytics for Firebase only
+            as described under "Information Collection and Use". Information created by earlier versions and still held by Firebase can be deleted on request: write to
             saripo.raitis@gmail.com.
         </p>
         <br /><h2 id="your-rights">Your Rights</h2>
@@ -204,7 +213,8 @@
         <br /><h2 id="third-party-access">Third Party Access</h2>
         <p>
             The Application uses a small number of third-party services, listed below. Data transmitted to them is
-            limited to the information described under "Advertising", "Game Center" and "Purchases". The Service
+            limited to the information described under "Information Collection and Use", "Advertising", "Game Center" and
+            "Purchases". The Service
             Provider may share your information with third parties in the ways that are described in this privacy
             statement.
         </p>
@@ -231,6 +241,11 @@
                 the Application:
             </p>
             <ul>
+                <li>
+                    <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer"
+                        >Google Analytics for Firebase</a
+                    >
+                </li>
                 <li>
                     <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer"
                         >AdMob</a
@@ -344,7 +359,7 @@
             the Service Provider at saripo.raitis@gmail.com.
         </p>
         <br />
-        <p>This privacy policy is effective as of 2026-11-13</p>
+        <p>This privacy policy is effective as of 2026-12-04</p>
         <br /><h2 id="your-consent">Your Consent</h2>
         <p>
             Where processing is based on consent, you provide that consent by affirmatively opting in to the relevant
